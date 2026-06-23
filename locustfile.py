@@ -1,0 +1,2 @@
+from scenarios.check_paper_detail import CheckPaperDetail
+from scenarios.check_paper_list import CheckPaperList

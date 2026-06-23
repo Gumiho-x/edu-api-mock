@@ -1,0 +1,6 @@
+BASE_URL = "http://127.0.0.1:8000"
+login_url = BASE_URL + "/api/login"
+create_url = BASE_URL + "/api/papers"
+check_paper_url = BASE_URL + "/api/papers"
+check_paper_details_url = BASE_URL + "/api/papers/"
+delete_paper_url = BASE_URL + "/api/papers/"
