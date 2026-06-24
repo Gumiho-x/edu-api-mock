@@ -1,5 +1,5 @@
 from locust import HttpUser, task, between
-from common.auth import login
+from common.locust_auth import login
 from common.create_paper import create_paper
 
 class CheckPaperList(HttpUser):

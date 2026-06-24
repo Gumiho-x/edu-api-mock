@@ -1,6 +1,6 @@
 from locust import HttpUser, task, between
 from threading import Lock
-from common.auth import login
+from common.locust_auth import login
 from common.create_paper import create_paper
 
 class CheckPaperDetail(HttpUser):
