@@ -83,7 +83,17 @@ EDU_API_MOCK/
 
 ---
 
-## 五、安装依赖
+## 五、登录账号
+
+| 角色 | 账号 | 密码 |
+|---|---|---|
+| 教师 | teacher01 | 123456 |
+| 教师 | teacher02 | 123456 |
+| 学生 | student01 | 123456 |
+
+---
+
+## 六、安装依赖
 
 进入项目根目录后，创建并激活虚拟环境：
 
@@ -100,7 +110,7 @@ python -m pip install -r requirements.txt
 
 ---
 
-## 六、启动 Mock 服务
+## 七、启动 Mock 服务
 
 在项目根目录执行：
 
@@ -122,7 +132,7 @@ http://127.0.0.1:8000/docs
 
 ---
 
-## 七、执行接口自动化测试
+## 八、执行接口自动化测试
 
 执行全部测试：
 
@@ -138,7 +148,7 @@ python -m pytest api_test\test_login.py -v
 
 ---
 
-## 八、生成 Allure 测试报告
+## 九、生成 Allure 测试报告
 
 生成 Allure 原始结果：
 
@@ -165,7 +175,7 @@ allure open allure-report
 
 ---
 
-## 九、Locust 基础性能测试
+## 十、Locust 基础性能测试
 
 启动 Locust Web UI：
 
@@ -193,7 +203,7 @@ python -m locust -f locustfile.py --host=http://127.0.0.1:8000 --headless --user
 
 ---
 
-## 十、测试覆盖范围
+## 十一、测试覆盖范围
 
 | 模块       | 覆盖内容                          |
 | -------- | ----------------------------- |
@@ -206,7 +216,7 @@ python -m locust -f locustfile.py --host=http://127.0.0.1:8000 --headless --user
 
 ---
 
-## 十一、项目特点
+## 十二、项目特点
 
 * 使用 FastAPI 搭建 Mock 服务，独立模拟接口业务规则
 * 使用 pytest 对接口正常、异常、权限、鉴权场景进行自动化校验
@@ -217,7 +227,7 @@ python -m locust -f locustfile.py --host=http://127.0.0.1:8000 --headless --user
 
 ---
 
-## 十二、相关文档
+## 十三、相关文档
 
 | 文档                              | 说明                |
 | ------------------------------- | ----------------- |
@@ -227,7 +237,7 @@ python -m locust -f locustfile.py --host=http://127.0.0.1:8000 --headless --user
 
 ---
 
-## 十三、注意事项
+## 十四、注意事项
 
 * 执行接口自动化测试前，需要先启动 FastAPI Mock 服务
 * 修改接口地址后，需要同步检查 `api_test/Project_Address.py`
